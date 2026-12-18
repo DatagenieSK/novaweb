@@ -1,0 +1,583 @@
+<!doctype html>
+<html lang="en-IN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Forno Rosso — Wood-fired pizza in Pune</title>
+    <meta
+      name="description"
+      content="Explore our wood-fired pizzas, sides and drinks for pickup in Koregaon Park, Pune."
+    />
+    <meta name="robots" content="noindex" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Forno Rosso | Wood-fired pizzeria — NovaOps demo" />
+    <meta property="og:description" content="Browse the menu and build a pickup order." />
+    <meta property="og:image" content="https://web.novaops.in/restaurant/preview.jpg" />
+    <meta property="og:image:alt" content="Forno Rosso website preview" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" href="./mark.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="./style.css" />
+    <script defer src="./app.js"></script>
+  </head>
+  <body id="top">
+    <header>
+      <nav class="wrap" aria-label="Main">
+        <a class="brand" href="#top"><img src="./mark.svg" alt="" />Forno Rosso</a>
+        <div id="links" class="links">
+          <a href="#menu">Menu</a><a href="#story">Our story</a><a href="#visit">Visit us</a>
+        </div>
+        <div class="inline">
+          <button class="btn bag">
+            <svg
+              aria-hidden="true"
+              width="18"
+              height="18"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.85"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="M4 7h16l1 14H3L4 7ZM8 10V6a4 4 0 1 1 8 0v4" />
+            </svg>
+            Your bag <span id="count">0</span></button
+          ><button
+            class="toggle icon"
+            aria-expanded="false"
+            aria-label="Navigation menu"
+            aria-controls="links"
+          >
+            <svg
+              aria-hidden="true"
+              width="23"
+              height="23"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.85"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="M3 7h18M3 16h18" /></svg
+            ><svg
+              aria-hidden="true"
+              width="23"
+              height="23"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.85"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="M5 5l14 14M19 5 5 19" />
+            </svg>
+          </button>
+        </div>
+      </nav>
+    </header>
+    <main>
+      <div class="hero wrap">
+        <div class="intro">
+          <div class="kicker">
+            <svg
+              aria-hidden="true"
+              width="22"
+              height="22"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.85"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="M12 2q8 6 8 12a8 8 0 1 1-16 0q0-4 4-7l1 5q4-4 3-10ZM12 13q6 7 0 9-6-2 0-9Z" />
+            </svg>
+            Wood-fired pizza · Pune
+          </div>
+          <h1>Slow dough.<br /><em>Hot pizza.</em></h1>
+          <p>
+            Our dough rests for 48 hours. We bake it over wood in 90 seconds, right here in Koregaon Park.
+          </p>
+          <div class="inline actions">
+            <a class="btn" href="#menu"
+              >Explore menu
+              <svg
+                aria-hidden="true"
+                width="20"
+                height="20"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.85"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="M4 12h16m-7-7 7 7-7 7" /></svg></a
+            ><a class="subtle inline" href="#visit"
+              ><svg
+                aria-hidden="true"
+                width="20"
+                height="20"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.85"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0M15 10a3 3 0 1 1-6 0 3 3 0 0 1 6 0" />
+              </svg>
+              Find us</a
+            >
+          </div>
+        </div>
+        <figure>
+          <img
+            class="pizza"
+            fetchpriority="high"
+            src="./margherita.webp"
+            alt="Wood-fired Margherita with a blistered crust, fresh basil and mozzarella"
+          />
+          <div class="seal">
+            <div>Hand<br />stretched<span>✦ DAILY ✦</span></div>
+          </div>
+          <figcaption>
+            Classic Margherita<svg
+              viewBox="0 0 92 55"
+              fill="none"
+              stroke="currentColor"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              stroke-width="2.4"
+              aria-hidden="true"
+            >
+              <path d="M3 42Q61 56 83 6m-22 7 23-9 1 22" />
+            </svg>
+          </figcaption>
+        </figure>
+      </div>
+      <div class="checker"></div>
+      <section class="wrap block" id="menu">
+        <div class="row menu-head">
+          <h2>Our menu</h2>
+          <div class="inline tabs" role="group" aria-label="Menu category">
+            <button aria-pressed="true">All</button><button aria-pressed="false">Pizzas</button
+            ><button aria-pressed="false">Sides</button><button aria-pressed="false">Drinks</button>
+          </div>
+        </div>
+        <div class="grid">
+          <article data-price="349" data-type="1">
+            <div class="dish"><img loading="lazy" src="./margherita.webp" alt="Classic Margherita" /></div>
+            <div class="details">
+              <h3>Classic Margherita</h3>
+              <p>San Marzano tomatoes, fior di latte, fresh basil and olive oil.</p>
+              <div class="row">
+                <b>₹349</b>
+                <div class="stepper">
+                  <button aria-label="Remove Classic Margherita" hidden>−</button><output hidden>0</output
+                  ><button aria-label="Add Classic Margherita">
+                    Add
+                    <svg
+                      aria-hidden="true"
+                      width="17"
+                      height="17"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="1.85"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    >
+                      <path d="M12 4v16m-8-8h16" />
+                    </svg>
+                  </button>
+                </div>
+              </div>
+            </div>
+          </article>
+          <article data-price="429" data-type="1">
+            <div class="dish"><img loading="lazy" src="./honey.webp" alt="Hot Honey" /></div>
+            <div class="details">
+              <h3>Hot Honey</h3>
+              <p>Smoked mozzarella, red chilli, jalapeños and a drizzle of hot honey.</p>
+              <div class="row">
+                <b>₹429</b>
+                <div class="stepper">
+                  <button aria-label="Remove Hot Honey" hidden>−</button><output hidden>0</output
+                  ><button aria-label="Add Hot Honey">
+                    Add
+                    <svg
+                      aria-hidden="true"
+                      width="17"
+                      height="17"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="1.85"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    >
+                      <path d="M12 4v16m-8-8h16" />
+                    </svg>
+                  </button>
+                </div>
+              </div>
+            </div>
+          </article>
+          <article data-price="399" data-type="1">
+            <div class="dish"><img loading="lazy" src="./fungi.webp" alt="Funghi" /></div>
+            <div class="details">
+              <h3>Funghi</h3>
+              <p>Roasted mushrooms, mozzarella, garlic confit and garden thyme.</p>
+              <div class="row">
+                <b>₹399</b>
+                <div class="stepper">
+                  <button aria-label="Remove Funghi" hidden>−</button><output hidden>0</output
+                  ><button aria-label="Add Funghi">
+                    Add
+                    <svg
+                      aria-hidden="true"
+                      width="17"
+                      height="17"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="1.85"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    >
+                      <path d="M12 4v16m-8-8h16" />
+                    </svg>
+                  </button>
+                </div>
+              </div>
+            </div>
+          </article>
+          <article data-price="419" data-type="1">
+            <div class="dish"><img loading="lazy" src="./hero.jpg" alt="Tandoori Paneer" /></div>
+            <div class="details">
+              <h3>Tandoori Paneer</h3>
+              <p>Charred paneer, red onion, peppers and fresh coriander.</p>
+              <div class="row">
+                <b>₹419</b>
+                <div class="stepper">
+                  <button aria-label="Remove Tandoori Paneer" hidden>−</button><output hidden>0</output
+                  ><button aria-label="Add Tandoori Paneer">
+                    Add
+                    <svg
+                      aria-hidden="true"
+                      width="17"
+                      height="17"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="1.85"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    >
+                      <path d="M12 4v16m-8-8h16" />
+                    </svg>
+                  </button>
+                </div>
+              </div>
+            </div>
+          </article>
+          <article data-price="159" data-type="2">
+            <div class="dish"><img loading="lazy" src="./knots.webp" alt="Garlic knots" /></div>
+            <div class="details">
+              <h3>Garlic knots</h3>
+              <p>Six dough knots in garlic butter with a side of house marinara.</p>
+              <div class="row">
+                <b>₹159</b>
+                <div class="stepper">
+                  <button aria-label="Remove Garlic knots" hidden>−</button><output hidden>0</output
+                  ><button aria-label="Add Garlic knots">
+                    Add
+                    <svg
+                      aria-hidden="true"
+                      width="17"
+                      height="17"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="1.85"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    >
+                      <path d="M12 4v16m-8-8h16" />
+                    </svg>
+                  </button>
+                </div>
+              </div>
+            </div>
+          </article>
+          <article data-price="99" data-type="3">
+            <div class="dish"><img loading="lazy" src="./lemonade.webp" alt="House lemonade" /></div>
+            <div class="details">
+              <h3>House lemonade</h3>
+              <p>Squeezed lemons, fresh mint, sparkling water and plenty of ice.</p>
+              <div class="row">
+                <b>₹99</b>
+                <div class="stepper">
+                  <button aria-label="Remove House lemonade" hidden>−</button><output hidden>0</output
+                  ><button aria-label="Add House lemonade">
+                    Add
+                    <svg
+                      aria-hidden="true"
+                      width="17"
+                      height="17"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="1.85"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    >
+                      <path d="M12 4v16m-8-8h16" />
+                    </svg>
+                  </button>
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+      <div id="story">
+        <div class="wrap block story">
+          <div>
+            <div class="kicker">Our story</div>
+            <h2>Two days,<br /><em>one oven.</em></h2>
+            <p>
+              Forno Rosso began with a backyard oven and Sunday pizza nights in Pune. Our little pizzeria
+              still starts the same way, with flour, water, salt and a pinch of yeast.
+            </p>
+          </div>
+          <div class="steps">
+            <div>
+              <b>48 hrs</b>
+              <div>
+                <h3>A slow rise</h3>
+                <p>We let the dough rest in the cold for two days to develop its flavour.</p>
+              </div>
+            </div>
+            <div>
+              <b>12″</b>
+              <div>
+                <h3>Stretched by hand</h3>
+                <p>We press each base from the centre out, leaving a rim full of air.</p>
+              </div>
+            </div>
+            <div>
+              <b>90 sec</b>
+              <div>
+                <h3>Into the fire</h3>
+                <p>A turn on the hot stone gives each crust its signature dark spots.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <section id="visit" class="wrap block row">
+        <div>
+          <h2>Come by for a slice.</h2>
+          <p class="inline">
+            <svg
+              aria-hidden="true"
+              width="20"
+              height="20"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.85"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0M15 10a3 3 0 1 1-6 0 3 3 0 0 1 6 0" />
+            </svg>
+            Lane 6, Koregaon Park, Pune
+          </p>
+          <p class="inline">
+            <svg
+              aria-hidden="true"
+              width="20"
+              height="20"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.85"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="M22 12A10 10 0 1 1 2 12a10 10 0 1 1 20 0M12 6v6l4 2" />
+            </svg>
+            Tuesday – Sunday · Noon – 10 pm
+          </p>
+        </div>
+        <a href="#menu" class="btn"
+          >Order for pickup
+          <svg
+            aria-hidden="true"
+            width="20"
+            height="20"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.85"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <path d="M4 12h16m-7-7 7 7-7 7" /></svg
+        ></a>
+      </section>
+    </main>
+    <div id="dock" hidden>
+      <button class="btn bag">
+        <svg
+          aria-hidden="true"
+          width="20"
+          height="20"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.85"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        >
+          <path d="M4 7h16l1 14H3L4 7ZM8 10V6a4 4 0 1 1 8 0v4" />
+        </svg>
+        <span aria-live="polite"></span> Review bag
+        <svg
+          aria-hidden="true"
+          width="20"
+          height="20"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.85"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        >
+          <path d="M4 12h16m-7-7 7 7-7 7" />
+        </svg>
+      </button>
+    </div>
+    <footer>
+      <div class="checker"></div>
+      <div class="wrap row credit">
+        <span>Fictional business · Website demo by <a href="https://web.novaops.in/">NovaOps</a></span
+        ><a href="https://web.novaops.in/#contact-form-section"
+          >Get a website like this
+          <svg
+            aria-hidden="true"
+            width="15"
+            height="15"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.85"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <path d="M5 19 19 5M6 5h13v13" /></svg
+        ></a>
+      </div>
+    </footer>
+    <dialog id="request" aria-labelledby="order-title">
+      <div class="box">
+        <div class="row">
+          <h2 id="order-title">Your bag</h2>
+          <button type="button" class="close icon" aria-label="Close">
+            <svg
+              aria-hidden="true"
+              width="20"
+              height="20"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.85"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="M5 5l14 14M19 5 5 19" />
+            </svg>
+          </button>
+        </div>
+        <div id="empty">
+          <p>Your bag is empty. Pick something fresh from the oven.</p>
+          <a href="#menu" class="btn"
+            >Browse menu
+            <svg
+              aria-hidden="true"
+              width="20"
+              height="20"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.85"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="M4 12h16m-7-7 7 7-7 7" /></svg
+          ></a>
+        </div>
+        <form>
+          <div id="summary"></div>
+          <div class="row total"><strong>Pickup total</strong><strong id="price"></strong></div>
+          <p class="inline">
+            <svg
+              aria-hidden="true"
+              width="16"
+              height="16"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.85"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path
+                d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0M15 10a3 3 0 1 1-6 0 3 3 0 0 1 6 0"
+              /></svg
+            >Koregaon Park · Tue–Sun, noon–10 pm
+          </p>
+          <label
+            >Your name<input
+              name="person"
+              required
+              pattern=".*\S.*"
+              placeholder="Enter your name"
+              maxlength="60"
+              autocomplete="name" /></label
+          ><label
+            >Pickup time or requests (optional)<input
+              name="notes"
+              maxlength="120"
+              placeholder="E.g. 7 pm, extra basil"
+          /></label>
+          <p class="note">
+            Demo only. Choose a recipient in WhatsApp to review the draft. Nothing is sent or confirmed
+            automatically.
+          </p>
+          <button type="submit" class="btn">
+            Continue to WhatsApp
+            <svg
+              aria-hidden="true"
+              width="20"
+              height="20"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.85"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="M5 19 19 5M6 5h13v13" />
+            </svg>
+          </button>
+        </form>
+      </div>
+    </dialog>
+  </body>
+</html>
