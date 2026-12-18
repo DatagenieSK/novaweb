@@ -168,7 +168,7 @@ nav {
   height: auto;
 }
 #navigation {
-  gap: clamp(20px, 3.2vw, 48px);
+  gap: clamp(14px, 5vw - 31px, 48px);
   font-size: 15px;
   font-weight: 620;
 }
