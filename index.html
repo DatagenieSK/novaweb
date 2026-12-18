@@ -1,519 +1,818 @@
-<!DOCTYPE html>
-<html lang="en">
-
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta http-equiv="X-Content-Type-Options" content="nosniff">
-    <meta name="referrer" content="strict-origin-when-cross-origin">
-    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com data:; img-src 'self' data: https:; connect-src 'self' https://api.web3forms.com; form-action 'self' https://api.web3forms.com; base-uri 'self';">
-    <title>NovaOps | High-Performance Web & App Development</title>
-    <meta name="theme-color" content="#7D0433">
-    <link rel="icon" type="image/png" href="assets/favicon.png">
-    <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link
-        href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Inter:wght@400;500;600;700;900&display=swap"
-        rel="stylesheet">
-    <link rel="stylesheet" href="style.css?v=3.1">
-</head>
-
-<body>
-    <div id="a4-loader" class="a4-loader">
-        <div class="terminal-container loader-terminal">
-            <div class="terminal-header">
-                <div class="terminal-buttons">
-                    <span class="t-btn close"></span>
-                    <span class="t-btn min"></span>
-                    <span class="t-btn max"></span>
-                </div>
-                <div class="terminal-title">~/novaops/boot_sequence.exe</div>
-            </div>
-            <div class="terminal-body terminal-font">
-                <p>>> NOVAOPS.sys initializing<span class="loading-dots"></span></p>
-                <div class="progress-bar-container">
-                    <div class="progress-bar"></div>
-                </div>
-                <p id="loader-status">>> CORE SYSTEMS ONLINE_</p>
-            </div>
+<!doctype html>
+<html lang="en-IN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>NovaOps — Website Design &amp; App Development Studio</title>
+    <meta
+      name="description"
+      content="Explore live restaurant, gym and coaching websites by NovaOps. Request a quote for a business website, web application or mobile app."
+    />
+    <meta name="referrer" content="strict-origin-when-cross-origin" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self' data:; connect-src 'self' https://api.web3forms.com; form-action 'self' https://api.web3forms.com; base-uri 'self'; object-src 'none'"
+    />
+    <meta name="theme-color" content="#7D0433" />
+    <link rel="canonical" href="https://web.novaops.in/" />
+    <meta property="og:title" content="NovaOps — Websites &amp; mobile apps for businesses" />
+    <meta property="og:description" content="See three working demos and tell us what you’d like to build." />
+    <meta property="og:url" content="https://web.novaops.in/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="https://web.novaops.in/assets/studio.jpg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" href="./assets/favicon.png" />
+    <link rel="apple-touch-icon" href="./assets/apple-touch-icon.png" />
+    <link rel="preload" as="font" href="./assets/dm-sans.woff2" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="./studio.css?v=1" />
+    <script defer src="./script.js?v=4"></script>
+  </head>
+  <body id="home">
+    <a class="skip" href="#main">Skip to content</a>
+    <header>
+      <nav class="wrap" aria-label="Main">
+        <a href="#home" class="logo"><img src="./assets/logo.png" alt="NovaOps" /></a>
+        <div id="navigation">
+          <a href="#demos">Live demos</a><a href="#services">Services</a><a href="#work">Projects</a
+          ><a href="#faq">FAQs</a>
         </div>
-    </div>
-
-    <div class="noise-overlay"></div>
-    <div class="custom-cursor"></div>
-
-    <nav class="navbar relative-z">
-        <div class="logo">
-            <a href="#home" class="logo-link">
-                <img src="assets/logo.png" alt="NovaOps Logo" class="nav-logo-img">
-            </a>
-        </div>
-        <ul class="nav-links">
-            <li><a href="#home">Home</a></li>
-            <li><a href="#features">Architecture</a></li>
-            <li><a href="#services">Services</a></li>
-            <li><a href="#work">Projects</a></li>
-            <li><a href="#contact-form-section">Contact</a></li>
-        </ul>
-        <a href="#contact-form-section" class="btn-primary magnetic-btn">Start a Project</a>
-    </nav>
-
-    <header id="home" class="hero relative-z split-layout">
-        <div class="hero-content">
-            <div class="status-badge">
-                <span class="pulse-indicator"></span> Full-Stack Web & Mobile App Engineering
-            </div>
-
-            <h1 class="hero-title">
-                Building High-Impact <br>
-                <span class="text-orange highlight-stroke">Web & Mobile</span> Apps.
-            </h1>
-            <p class="hero-subtitle">
-                NovaOps is a modern engineering studio crafting enterprise web applications, high-performance mobile
-                apps, and robust cloud architectures for visionary startups and global brands.
-            </p>
-            <div class="hero-ctas">
-                <a href="#services" class="btn-primary magnetic-btn" id="cta-main">Explore Services</a>
-                <a href="#work" class="btn-secondary link-hover-effect" id="cta-secondary">→ View Selected Work</a>
-            </div>
-        </div>
-
-        <div class="hero-visual">
-            <div class="terminal-container hero-terminal">
-                <div class="terminal-header">
-                    <div class="terminal-buttons">
-                        <span class="t-btn close"></span>
-                        <span class="t-btn min"></span>
-                        <span class="t-btn max"></span>
-                    </div>
-                    <div class="terminal-title">~/novaops/core_systems.sh</div>
-                </div>
-                <div class="terminal-body terminal-font">
-                    <p class="code-line"><span class="text-orange">engineer</span>@novaops:~$ ./deploy_production</p>
-                    <p class="code-line">> Initializing NovaOps application stack...</p>
-                    <p class="code-line">> [OK] Fullstack Web Platforms (Next.js / React / Node)</p>
-                    <p class="code-line">> [OK] Native & Cross-Platform Mobile (iOS / Android)</p>
-                    <p class="code-line">> [OK] Cloud DevOps & CI/CD Pipelines</p>
-                    <p class="code-line">> [OK] Real-time APIs & Microservices</p>
-                    <p class="code-line text-orange blink-cursor">> Status: PRODUCTION_READY_</p>
-                </div>
-            </div>
-        </div>
+        <a href="#contact-form-section" class="button"
+          >Start a project
+          <svg
+            aria-hidden="true"
+            width="18"
+            height="18"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.85"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <path d="M5 19 19 5M6 5h13v13" /></svg
+        ></a>
+        <button class="toggle" aria-label="Navigation menu" aria-expanded="false" aria-controls="navigation">
+          <svg
+            aria-hidden="true"
+            width="24"
+            height="24"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.85"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <path d="M3 7h18M3 16h18" /></svg
+          ><svg
+            aria-hidden="true"
+            width="24"
+            height="24"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.85"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <path d="M5 5l14 14M19 5 5 19" />
+          </svg>
+        </button>
+      </nav>
     </header>
-
-    <section id="features" class="how-to-work relative-z">
-        <div class="section-header-centered">
-            <h2 class="section-title text-orange">Engineered For Performance & Scale</h2>
-            <p class="section-subtitle">We design and develop software that withstands rapid growth, surges in traffic,
-                and complex enterprise requirements without missing a beat.</p>
+    <main id="main">
+      <div class="mast">
+        <div class="wrap hero">
+          <div class="intro">
+            <div class="label">Web &amp; app development studio</div>
+            <h1>Websites that<br />turn visitors<br /><em>into customers.</em></h1>
+            <p>
+              We build websites and apps that make it easy to order online, book a class or request a quote.
+            </p>
+            <div class="actions">
+              <a class="button" href="#demos"
+                >Explore live demos
+                <svg
+                  aria-hidden="true"
+                  width="20"
+                  height="20"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.85"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="M12 3v18m-7-7 7 7 7-7" /></svg></a
+              ><a class="text" href="#contact-form-section"
+                >Get a quote
+                <svg
+                  aria-hidden="true"
+                  width="18"
+                  height="18"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.85"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="M5 19 19 5M6 5h13v13" /></svg
+              ></a>
+            </div>
+          </div>
+          <div class="visual" role="group" aria-label="Website previews">
+            <div class="halo" aria-hidden="true"></div>
+            <div class="arc" aria-hidden="true"></div>
+            <div class="arc small" aria-hidden="true"></div>
+            <a href="./restaurant/" class="device restaurant" aria-label="Open Forno Rosso demo"
+              ><img src="./assets/restaurant.webp" alt="" fetchpriority="high" /></a
+            ><a href="./gym/" class="device gym" aria-label="Open REP/LAB demo"
+              ><img src="./assets/gym.webp" alt="" fetchpriority="high"
+            /></a>
+            <span class="spark"
+              ><svg
+                aria-hidden="true"
+                width="54"
+                height="54"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.85"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="M12 2q1 9 10 10-9 1-10 10Q11 13 2 12 11 11 12 2Z" /></svg></span
+            ><span class="spark mini"
+              ><svg
+                aria-hidden="true"
+                width="30"
+                height="30"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.85"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="M12 2q1 9 10 10-9 1-10 10Q11 13 2 12 11 11 12 2Z" /></svg
+            ></span>
+          </div>
         </div>
-
-        <div class="architecture-stack">
-            <div class="stack-item animate-on-scroll">
-                <div class="stack-number">01</div>
-                <div class="stack-content">
-                    <h3 class="stack-title">Modern Full-Stack Stack</h3>
-                    <p class="stack-text">Built on Next.js, React, TypeScript, Node.js, and Python with clean
-                        architecture, high modularity, and sub-second render speeds.</p>
-                </div>
-            </div>
-            <div class="stack-item animate-on-scroll" style="transition-delay: 0.1s;">
-                <div class="stack-number">02</div>
-                <div class="stack-content">
-                    <h3 class="stack-title">Cross-Platform Excellence</h3>
-                    <p class="stack-text">Native performance and fluid 120 FPS animations on both iOS and Android
-                        through optimized Flutter and React Native toolchains.</p>
-                </div>
-            </div>
-            <div class="stack-item animate-on-scroll" style="transition-delay: 0.2s;">
-                <div class="stack-number">03</div>
-                <div class="stack-content">
-                    <h3 class="stack-title">DevOps & Cloud Automation</h3>
-                    <p class="stack-text">Zero-downtime CI/CD workflows, automated testing suites, and autoscaling
-                        infrastructure on AWS, GCP, and Kubernetes.</p>
-                </div>
-            </div>
+      </div>
+      <section id="demos" class="wrap block">
+        <div class="label">Live websites</div>
+        <div class="row heading">
+          <h2>Try the demos<span>.</span></h2>
+          <p>Explore three fictional businesses, from the first click to the WhatsApp enquiry.</p>
         </div>
-    </section>
-
-    <section id="services" class="services relative-z">
-        <div class="services-header animate-on-scroll">
-            <div class="services-telemetry-badge">
-                <span class="pulse-indicator"></span> DEPLOYMENT SPECIFICATIONS v2.4
+        <div class="projects">
+          <article class="restaurant">
+            <a class="screen" href="./restaurant/" aria-label="Open Forno Rosso website demo">
+              <div class="browser">
+                <div class="bar"><span></span><span></span><span></span></div>
+                <img loading="lazy" src="./restaurant/preview.jpg" alt="Forno Rosso desktop website" />
+              </div>
+              <img class="mobile" loading="lazy" src="./assets/restaurant.webp" alt=""
+            /></a>
+            <div class="row">
+              <h3>Forno Rosso</h3>
+              <span class="type">Restaurant</span>
             </div>
-            <h2 class="services-main-title text-orange">Core Development Services</h2>
-            <p class="section-subtitle">Full-lifecycle software engineering from frontend architecture to production cloud deployment.</p>
+            <p>Browse pizzas, edit a pickup order and send the details through WhatsApp.</p>
+            <div class="actions">
+              <a class="text" href="./restaurant/"
+                >Open demo
+                <svg
+                  aria-hidden="true"
+                  width="17"
+                  height="17"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.85"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="M5 19 19 5M6 5h13v13" /></svg></a
+              ><a href="#contact-form-section" data-pick="restaurant"
+                >Get one like this
+                <svg
+                  aria-hidden="true"
+                  width="16"
+                  height="16"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.85"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="M4 12h16m-7-7 7 7-7 7" /></svg
+              ></a>
+            </div>
+          </article>
+          <article class="gym">
+            <a class="screen" href="./gym/" aria-label="Open REP/LAB website demo">
+              <div class="browser">
+                <div class="bar"><span></span><span></span><span></span></div>
+                <img loading="lazy" src="./gym/preview.jpg" alt="REP/LAB desktop website" />
+              </div>
+              <img class="mobile" loading="lazy" src="./assets/gym.webp" alt=""
+            /></a>
+            <div class="row">
+              <h3>REP/LAB</h3>
+              <span class="type">Gym</span>
+            </div>
+            <p>Compare plans, check the weekly timetable and request a trial class.</p>
+            <div class="actions">
+              <a class="text" href="./gym/"
+                >Open demo
+                <svg
+                  aria-hidden="true"
+                  width="17"
+                  height="17"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.85"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="M5 19 19 5M6 5h13v13" /></svg></a
+              ><a href="#contact-form-section" data-pick="gym"
+                >Get one like this
+                <svg
+                  aria-hidden="true"
+                  width="16"
+                  height="16"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.85"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="M4 12h16m-7-7 7 7-7 7" /></svg
+              ></a>
+            </div>
+          </article>
+          <article class="coaching">
+            <a class="screen" href="./coaching/" aria-label="Open Orbit Academy website demo">
+              <div class="browser">
+                <div class="bar"><span></span><span></span><span></span></div>
+                <img loading="lazy" src="./coaching/preview.jpg" alt="Orbit Academy desktop website" />
+              </div>
+              <img class="mobile" loading="lazy" src="./assets/coaching.webp" alt=""
+            /></a>
+            <div class="row">
+              <h3>Orbit Academy</h3>
+              <span class="type">Coaching institute</span>
+            </div>
+            <p>Filter courses by class, try a practice question and enquire about fees.</p>
+            <div class="actions">
+              <a class="text" href="./coaching/"
+                >Open demo
+                <svg
+                  aria-hidden="true"
+                  width="17"
+                  height="17"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.85"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="M5 19 19 5M6 5h13v13" /></svg></a
+              ><a href="#contact-form-section" data-pick="coaching"
+                >Get one like this
+                <svg
+                  aria-hidden="true"
+                  width="16"
+                  height="16"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.85"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="M4 12h16m-7-7 7 7-7 7" /></svg
+              ></a>
+            </div>
+          </article>
         </div>
-
-        <div class="services-master-container">
-            <!-- TIER 1: FLAGSHIP PILLARS (Web & Mobile) -->
-            <div class="services-flagship-grid">
-                <!-- 01. Web Application Development -->
-                <div class="service-card flagship-card animate-on-scroll">
-                    <div class="service-card-header">
-                        <div class="service-icon-box">💻</div>
-                        <div class="service-header-meta">
-                            <span class="service-code-tag">// FLAGSHIP_01</span>
-                            <span class="service-subtag">HIGH-CONCURRENCY WEB</span>
-                        </div>
-                    </div>
-                    
-                    <div class="service-body">
-                        <h3>Web Application Development</h3>
-                        <p>Bespoke web applications, SaaS platforms, client portals, and progressive web apps engineered with modern frameworks, lightning-fast SSR, and scalable backends.</p>
-                    </div>
-
-                    <!-- Unique Micro-Widget: Live Build Terminal -->
-                    <div class="service-micro-widget terminal-widget">
-                        <div class="widget-topbar">
-                            <div class="widget-traffic-lights">
-                                <span class="light red"></span>
-                                <span class="light yellow"></span>
-                                <span class="light green"></span>
-                            </div>
-                            <span class="widget-title">~/web/production_build.log</span>
-                        </div>
-                        <div class="widget-content font-mono">
-                            <p class="code-txt"><span class="text-orange">></span> next build --profile --standalone</p>
-                            <p class="code-txt text-muted">✓ Compiled 148 dynamic routes in 0.38s</p>
-                            <p class="code-txt code-highlight">⚡ Core Web Vitals: 100 Perf • 99ms Edge TTFB</p>
-                        </div>
-                    </div>
-
-                    <div class="service-stack">
-                        <span>Next.js 14</span>
-                        <span>React</span>
-                        <span>TypeScript</span>
-                        <span>Node.js</span>
-                        <span>PostgreSQL</span>
-                    </div>
-                </div>
-
-                <!-- 02. Mobile App Development -->
-                <div class="service-card flagship-card animate-on-scroll" style="transition-delay: 0.1s;">
-                    <div class="service-card-header">
-                        <div class="service-icon-box">📱</div>
-                        <div class="service-header-meta">
-                            <span class="service-code-tag">// FLAGSHIP_02</span>
-                            <span class="service-subtag">NATIVE & FLUTTER</span>
-                        </div>
-                    </div>
-                    
-                    <div class="service-body">
-                        <h3>Mobile App Development</h3>
-                        <p>Production-ready iOS and Android mobile apps designed for optimal touch ergonomics, offline storage, biometric security, and push notifications.</p>
-                    </div>
-
-                    <!-- Unique Micro-Widget: Dual Platform Specs -->
-                    <div class="service-micro-widget mobile-widget">
-                        <div class="mobile-platform-selector">
-                            <span class="platform-chip active"><span class="glyph"></span> iOS / Swift</span>
-                            <span class="platform-chip active"><span class="glyph">🤖</span> Android / Kotlin</span>
-                            <span class="platform-chip active"><span class="glyph">⚡</span> Flutter Engine</span>
-                        </div>
-                        <div class="mobile-benchmark-list font-mono">
-                            <div class="benchmark-item">
-                                <span class="bench-label">Frame Budget</span>
-                                <span class="bench-value">120 FPS V-Sync</span>
-                            </div>
-                            <div class="benchmark-item">
-                                <span class="bench-label">Offline Store</span>
-                                <span class="bench-value">Encrypted SQLite</span>
-                            </div>
-                            <div class="benchmark-item">
-                                <span class="bench-label">Auth Layer</span>
-                                <span class="bench-value">Biometric Keychain</span>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="service-stack">
-                        <span>Flutter</span>
-                        <span>React Native</span>
-                        <span>Swift</span>
-                        <span>Kotlin</span>
-                        <span>Firebase</span>
-                    </div>
-                </div>
+      </section>
+      <section id="services" class="dark">
+        <div class="wrap block split">
+          <div>
+            <div class="label">Services</div>
+            <h2>
+              What do you<br />
+              want to <em>build?</em>
+            </h2>
+            <a class="button" href="#contact-form-section"
+              >Discuss a project
+              <svg
+                aria-hidden="true"
+                width="20"
+                height="20"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.85"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="M5 19 19 5M6 5h13v13" /></svg
+            ></a>
+          </div>
+          <div class="list">
+            <div>
+              <a href="#contact-form-section" data-pick="service-0"
+                ><h3>Business websites</h3>
+                <svg
+                  aria-hidden="true"
+                  width="23"
+                  height="23"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.85"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="M5 19 19 5M6 5h13v13" /></svg
+              ></a>
+              <p>
+                Give customers a clear view of your services, prices and opening hours. Add a booking request,
+                WhatsApp order or enquiry form.
+              </p>
             </div>
-
-            <!-- TIER 2: SPECIALIZED CAPABILITIES (4 Columns) -->
-            <div class="services-engines-grid">
-                <!-- 03. API & Cloud Infrastructure -->
-                <div class="service-card engine-card animate-on-scroll" style="transition-delay: 0.2s;">
-                    <div class="service-card-header">
-                        <div class="service-icon-box small">⚡</div>
-                        <span class="service-code-tag">// CLOUD_03</span>
-                    </div>
-                    
-                    <div class="service-body">
-                        <h3>API & Cloud Infra</h3>
-                        <p>High-throughput REST & GraphQL APIs, microservices, and automated cloud deployments.</p>
-                    </div>
-
-                    <!-- Micro-Widget: Microservice Flow Diagram -->
-                    <div class="service-micro-widget pipeline-widget font-mono">
-                        <div class="pipeline-flow">
-                            <div class="flow-step">API GW</div>
-                            <span class="flow-arrow">➔</span>
-                            <div class="flow-step">K8s Pods</div>
-                            <span class="flow-arrow">➔</span>
-                            <div class="flow-step">Postgres</div>
-                        </div>
-                        <div class="pipeline-telemetry">
-                            <span>p99 Latency: <strong>32ms</strong></span>
-                            <span>Auto-Scale: <strong>On</strong></span>
-                        </div>
-                    </div>
-
-                    <div class="service-stack">
-                        <span>GraphQL</span>
-                        <span>Docker</span>
-                        <span>AWS</span>
-                        <span>K8s</span>
-                    </div>
-                </div>
-
-                <!-- 04. AI & Intelligent Integrations -->
-                <div class="service-card engine-card animate-on-scroll" style="transition-delay: 0.3s;">
-                    <div class="service-card-header">
-                        <div class="service-icon-box small">🤖</div>
-                        <span class="service-code-tag">// AI_04</span>
-                    </div>
-                    
-                    <div class="service-body">
-                        <h3>AI & Integrations</h3>
-                        <p>Custom LLM agents, vector semantic search, and autonomous workflow automation.</p>
-                    </div>
-
-                    <!-- Micro-Widget: AI Agent Stream -->
-                    <div class="service-micro-widget ai-widget font-mono">
-                        <div class="ai-status-row">
-                            <span class="status-indicator-dot"></span>
-                            <span class="ai-mode-text">Autonomous Agent Active</span>
-                        </div>
-                        <div class="ai-stream-box">
-                            <p class="ai-log">> RAG Query: 14ms (cosine 0.96)</p>
-                            <p class="ai-log text-orange">> Tool Exec: Payload Dispatched_</p>
-                        </div>
-                    </div>
-
-                    <div class="service-stack">
-                        <span>OpenAI</span>
-                        <span>LangChain</span>
-                        <span>Vector DBs</span>
-                        <span>Python</span>
-                    </div>
-                </div>
-
-                <!-- 05. UI/UX Product Design -->
-                <div class="service-card engine-card animate-on-scroll" style="transition-delay: 0.4s;">
-                    <div class="service-card-header">
-                        <div class="service-icon-box small">🎨</div>
-                        <span class="service-code-tag">// UX_05</span>
-                    </div>
-                    
-                    <div class="service-body">
-                        <h3>UI/UX Product Design</h3>
-                        <p>Design systems, interactive prototypes, user journeys, and conversion interfaces.</p>
-                    </div>
-
-                    <!-- Micro-Widget: Design System Tokens -->
-                    <div class="service-micro-widget design-widget font-mono">
-                        <div class="design-palette-preview">
-                            <span class="palette-swatch" style="background: #7D0433;" title="Nova Burgundy"></span>
-                            <span class="palette-swatch" style="background: #E85D88;" title="Rose Light"></span>
-                            <span class="palette-swatch" style="background: #111111;" title="Dark Border"></span>
-                            <span class="palette-swatch" style="background: #FCF8F9;" title="Cream Canvas"></span>
-                        </div>
-                        <div class="design-tokens-text">
-                            <span>8pt Baseline</span> • <span>DM Serif</span> • <span>Inter</span>
-                        </div>
-                    </div>
-
-                    <div class="service-stack">
-                        <span>Figma</span>
-                        <span>Tokens</span>
-                        <span>Prototypes</span>
-                        <span>Storybook</span>
-                    </div>
-                </div>
-
-                <!-- 06. DevOps, Security & Maintenance -->
-                <div class="service-card engine-card animate-on-scroll" style="transition-delay: 0.5s;">
-                    <div class="service-card-header">
-                        <div class="service-icon-box small">🛡️</div>
-                        <span class="service-code-tag">// SEC_06</span>
-                    </div>
-                    
-                    <div class="service-body">
-                        <h3>DevOps & Security</h3>
-                        <p>Automated zero-downtime CI/CD, vulnerability audits, and 24/7 SLA infrastructure.</p>
-                    </div>
-
-                    <!-- Micro-Widget: Realtime Uptime Telemetry -->
-                    <div class="service-micro-widget uptime-widget font-mono">
-                        <div class="uptime-bar-graph">
-                            <span class="uptime-tick active"></span>
-                            <span class="uptime-tick active"></span>
-                            <span class="uptime-tick active"></span>
-                            <span class="uptime-tick active"></span>
-                            <span class="uptime-tick active"></span>
-                            <span class="uptime-tick active"></span>
-                            <span class="uptime-tick active"></span>
-                            <span class="uptime-tick active"></span>
-                            <span class="uptime-tick active"></span>
-                        </div>
-                        <div class="uptime-stats-row">
-                            <span class="uptime-val text-orange">99.98% SLA</span>
-                            <span class="cve-val">0 Vulns</span>
-                        </div>
-                    </div>
-
-                    <div class="service-stack">
-                        <span>CI/CD</span>
-                        <span>Security Audit</span>
-                        <span>Linux</span>
-                        <span>24/7 SLA</span>
-                    </div>
-                </div>
+            <div>
+              <a href="#contact-form-section" data-pick="service-1"
+                ><h3>Web applications</h3>
+                <svg
+                  aria-hidden="true"
+                  width="23"
+                  height="23"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.85"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="M5 19 19 5M6 5h13v13" /></svg
+              ></a>
+              <p>
+                Manage orders, track inventory or give customers a private dashboard. We design the screens
+                and build the APIs behind them.
+              </p>
             </div>
+            <div>
+              <a href="#contact-form-section" data-pick="service-2"
+                ><h3>Mobile apps</h3>
+                <svg
+                  aria-hidden="true"
+                  width="23"
+                  height="23"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.85"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="M5 19 19 5M6 5h13v13" /></svg
+              ></a>
+              <p>
+                Take a new Android or iOS app from the first screen designs to a working release, with
+                sign-in, notifications and offline features as needed.
+              </p>
+            </div>
+            <div>
+              <a href="#contact-form-section" data-pick="service-3"
+                ><h3>Design & development support</h3>
+                <svg
+                  aria-hidden="true"
+                  width="23"
+                  height="23"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.85"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="M5 19 19 5M6 5h13v13" /></svg
+              ></a>
+              <p>
+                Improve the site you already have. We can redesign a checkout, connect your tools, add AI
+                features or manage cloud deployment.
+              </p>
+            </div>
+          </div>
         </div>
-    </section>
-
-    <section id="work" class="portfolio-section relative-z">
-        <div class="section-header-centered animate-on-scroll">
-            <h2 class="section-title text-orange">Featured Work & Applications</h2>
-            <p class="section-subtitle">A showcase of battle-tested web platforms and mobile applications delivered by
-                NovaOps.</p>
+      </section>
+      <section id="work" class="wrap block">
+        <div class="label">Portfolio</div>
+        <div class="heading row">
+          <h2>Selected projects<span>.</span></h2>
+          <p>Explore the features and technology behind eight web and mobile projects.</p>
         </div>
-
-        <div class="project-grid">
-            <div class="project-card animate-on-scroll">
-                <div class="project-tech">HTML5 • PHP • MySQL • WordPress • CSS3</div>
-                <h3 class="project-title">Onedot Logistics</h3>
-                <p class="project-desc">Official website for a logistics company showcasing comprehensive logistics
-                    solutions, detailed service descriptions, customer testimonials, and an easy-to-navigate layout.</p>
-            </div>
-            <div class="project-card animate-on-scroll" style="transition-delay: 0.1s;">
-                <div class="project-tech">Blockchain • React • Node.js • MongoDB</div>
-                <h3 class="project-title">Drala</h3>
-                <p class="project-desc">Private blockchain platform for exclusive cryptocurrency use in designated
-                    spaces. Built on the MERN stack with Hyperledger Fabric / Quorum for confidential, secure
-                    transactions.</p>
-            </div>
-            <div class="project-card animate-on-scroll" style="transition-delay: 0.2s;">
-                <div class="project-tech">React • Node.js • Express • MySQL</div>
-                <h3 class="project-title">Innovacio Technologies</h3>
-                <p class="project-desc">Comprehensive web and mobile platform built on the MERN stack highlighting AI
-                    and ML solutions, from predictive analytics to natural language processing.</p>
-            </div>
-            <div class="project-card animate-on-scroll">
-                <div class="project-tech">Java • Android • PHP • MySQL</div>
-                <h3 class="project-title">Medicine Stockist</h3>
-                <p class="project-desc">Pharmacy management application featuring Inventory Management, Sales Tracking,
-                    Expiry Alerts, Advanced Medicine Search, and a dashboard for daily transactions and stock status.
-                </p>
-            </div>
-            <div class="project-card animate-on-scroll" style="transition-delay: 0.1s;">
-                <div class="project-tech">Java • Android • Node.js • MongoDB • Firebase</div>
-                <h3 class="project-title">Nashbud - Share. Don't Care.</h3>
-                <p class="project-desc">Secure social platform for authentic connections based on shared interests,
-                    featuring 'Flicks' for sharing fleeting moments with real-time reactions and disappearance timers.
-                </p>
-            </div>
-            <div class="project-card animate-on-scroll" style="transition-delay: 0.2s;">
-                <div class="project-tech">HTML5 • CSS3 • JavaScript • jQuery</div>
-                <h3 class="project-title">DecoSquare</h3>
-                <p class="project-desc">Interior design and decor solutions website showcasing interior designing,
-                    modular kitchens, wardrobes, home automation, and a project portfolio.</p>
-            </div>
-            <div class="project-card animate-on-scroll">
-                <div class="project-tech">Java • Android • PHP • MySQL • Firebase • Kotlin</div>
-                <h3 class="project-title">Catalog Maker: Create & Share</h3>
-                <p class="project-desc">Business catalog creation tool offering intuitive features for designing
-                    catalogs, adding product details, and customizing layouts.</p>
-            </div>
-            <div class="project-card animate-on-scroll" style="transition-delay: 0.1s;">
-                <div class="project-tech">Java • Android • PHP • MySQL • Firebase</div>
-                <h3 class="project-title">NioPractice: JEE Math Practice</h3>
-                <p class="project-desc">AI-driven educational app tailored for JEE aspirants, adapting to each student's
-                    pace and style to improve speed, accuracy, and retention in Mathematics.</p>
-            </div>
+        <div class="archive">
+          <details>
+            <summary>
+              <span>Onedot Logistics</span><small>Website</small
+              ><svg
+                aria-hidden="true"
+                width="20"
+                height="20"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.85"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="M12 4v16m-8-8h16" />
+              </svg>
+            </summary>
+            <p>
+              A service directory for a logistics company, with detailed shipping options and customer
+              feedback.
+            </p>
+            <p class="tech">WordPress · PHP · MySQL</p>
+          </details>
+          <details>
+            <summary>
+              <span>Medicine Stockist</span><small>Android app</small
+              ><svg
+                aria-hidden="true"
+                width="20"
+                height="20"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.85"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="M12 4v16m-8-8h16" />
+              </svg>
+            </summary>
+            <p>Pharmacy staff can find medicines, record sales and spot stock nearing expiry.</p>
+            <p class="tech">Java · Android · PHP · MySQL</p>
+          </details>
+          <details>
+            <summary>
+              <span>DecoSquare</span><small>Website</small
+              ><svg
+                aria-hidden="true"
+                width="20"
+                height="20"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.85"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="M12 4v16m-8-8h16" />
+              </svg>
+            </summary>
+            <p>An interior design portfolio organised around kitchens, wardrobes and home automation.</p>
+            <p class="tech">HTML · CSS · JavaScript · jQuery</p>
+          </details>
+          <details>
+            <summary>
+              <span>NioPractice</span><small>Android app</small
+              ><svg
+                aria-hidden="true"
+                width="20"
+                height="20"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.85"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="M12 4v16m-8-8h16" />
+              </svg>
+            </summary>
+            <p>JEE maths practice that adjusts to each student’s pace and accuracy.</p>
+            <p class="tech">Java · Android · PHP · MySQL · Firebase</p>
+          </details>
+          <details>
+            <summary>
+              <span>Innovacio Technologies</span><small>Web & mobile</small
+              ><svg
+                aria-hidden="true"
+                width="20"
+                height="20"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.85"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="M12 4v16m-8-8h16" />
+              </svg>
+            </summary>
+            <p>An overview of AI services, from predictive analytics to natural language processing.</p>
+            <p class="tech">React · Node.js · Express · MySQL</p>
+          </details>
+          <details>
+            <summary>
+              <span>Catalog Maker</span><small>Android app</small
+              ><svg
+                aria-hidden="true"
+                width="20"
+                height="20"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.85"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="M12 4v16m-8-8h16" />
+              </svg>
+            </summary>
+            <p>
+              A catalogue builder for businesses to add product details, customise layouts and share
+              collections.
+            </p>
+            <p class="tech">Java · Kotlin · Android · Firebase</p>
+          </details>
+          <details>
+            <summary>
+              <span>Nashbud</span><small>Android app</small
+              ><svg
+                aria-hidden="true"
+                width="20"
+                height="20"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.85"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="M12 4v16m-8-8h16" />
+              </svg>
+            </summary>
+            <p>
+              A social app for finding shared interests and posting short-lived updates with live reactions.
+            </p>
+            <p class="tech">Java · Node.js · MongoDB · Firebase</p>
+          </details>
+          <details>
+            <summary>
+              <span>Drala</span><small>Web application</small
+              ><svg
+                aria-hidden="true"
+                width="20"
+                height="20"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.85"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="M12 4v16m-8-8h16" />
+              </svg>
+            </summary>
+            <p>A private transaction platform for use in designated spaces.</p>
+            <p class="tech">React · Node.js · MongoDB · Blockchain</p>
+          </details>
         </div>
-    </section>
-
-    <section id="contact-form-section" class="contact-form-section relative-z">
-        <div class="terminal-container animate-on-scroll">
-            <div class="terminal-header">
-                <div class="terminal-buttons">
-                    <span class="t-btn close"></span>
-                    <span class="t-btn min"></span>
-                    <span class="t-btn max"></span>
-                </div>
-                <div class="terminal-title">~/novaops/initiate_project.exe</div>
+      </section>
+      <div class="paper">
+        <section id="features" class="wrap block">
+          <div class="label">Our process</div>
+          <h2>From brief to launch<span>.</span></h2>
+          <div class="steps">
+            <div>
+              <b>01</b>
+              <h3>Share your goal</h3>
+              <p>
+                Tell us what visitors should be able to do. We’ll agree on the essentials, cost and timeline.
+              </p>
             </div>
-
-            <div class="terminal-body">
-                <h2 class="terminal-heading text-orange">Let's Build Something Exceptional.</h2>
-                <p class="terminal-sub">Have a web platform, mobile app, or digital product in mind? Let's discuss
-                    requirements and kick off your build.</p>
-
-                    <form id="a4ContactForm" class="brutal-form code-style-form"
-                        action="https://api.web3forms.com/submit" method="POST">
-                        <input type="hidden" name="access_key" value="914edbca-5f5e-4ed4-8574-67fca47922b2">
-                        <input type="hidden" name="subject" value="New Project Inquiry | NovaOps">
-                        <input type="hidden" name="from_name" value="NovaOps Website">
-                        <!-- Botcheck Honeypot to block automated spambots -->
-                        <input type="checkbox" name="botcheck" id="botcheck" style="display: none !important;" tabindex="-1" autocomplete="off">
-                        <div class="input-group">
-                            <label for="userName">>> Client_Name_</label>
-                            <input type="text" id="userName" name="name" placeholder="Your Name or Company" maxlength="100" required>
-                        </div>
-                        <div class="input-group">
-                            <label for="userEmail">>> Work_Email_</label>
-                            <input type="email" id="userEmail" name="email" placeholder="yourname@company.com" maxlength="120" required>
-                        </div>
-                        <div class="input-group">
-                            <label for="userMessage">>> Project_Scope_</label>
-                            <textarea id="userMessage" name="message" rows="5" maxlength="3000" placeholder="Describe your web or mobile app requirements, timeline, and tech stack..." required></textarea>
-                        </div>
-                        <button type="submit" id="submitBtn" class="btn-primary run-command-btn">Execute
-                            Transmission</button>
-                    </form>
+            <div>
+              <b>02</b>
+              <h3>Review a prototype</h3>
+              <p>Try the key screens on your phone and computer. Give feedback before we finish the build.</p>
             </div>
-        </div>
-    </section>
-
-    <div id="successToast" class="success-toast" style="display: none;" role="status" aria-live="polite">
-        <div class="toast-content">
-            <span class="toast-icon">🚀</span>
-            <div class="toast-text">
-                <span class="toast-title">Payload Delivered!</span>
-                <span class="toast-desc">Transmission dispatched to sk@novaops.in.</span>
+            <div>
+              <b>03</b>
+              <h3>Test and launch</h3>
+              <p>We check the layout, links and forms together, then put the finished site on your domain.</p>
             </div>
+          </div>
+        </section>
+      </div>
+      <section id="faq" class="wrap block split">
+        <div>
+          <div class="label">FAQs</div>
+          <h2>Before we start<span>.</span></h2>
         </div>
-        <div class="toast-progress"></div>
-    </div>
-
-    <footer class="site-footer relative-z">
-        <div class="footer-content animate-on-scroll">
-            <img src="assets/logo.png" alt="NovaOps Logo" class="footer-logo-img">
-            <div class="contact-details terminal-font">
-                <p><strong>NovaOps Web & App Development Studio</strong><br>Engineering Next-Generation Digital
-                    Experiences</p>
-                <p><strong>Email:</strong> <a href="mailto:sk@novaops.in"
-                        style="color: var(--accent-light); text-decoration: none;">sk@novaops.in</a></p>
+        <div>
+          <details>
+            <summary>
+              What will my project cost?
+              <svg
+                aria-hidden="true"
+                width="20"
+                height="20"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.85"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="M12 4v16m-8-8h16" />
+              </svg>
+            </summary>
+            <p>
+              The price depends on the number of pages, features and integrations. Send a short brief or pick
+              a demo you like. We’ll outline the work and quote for your requirements.
+            </p>
+          </details>
+          <details>
+            <summary>
+              Can you adapt a demo for my business?
+              <svg
+                aria-hidden="true"
+                width="20"
+                height="20"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.85"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="M12 4v16m-8-8h16" />
+              </svg>
+            </summary>
+            <p>
+              Yes. Choose “Get one like this” under a demo and tell us about your business. We can change the
+              branding, photos, content and the way customers contact you.
+            </p>
+          </details>
+          <details>
+            <summary>
+              How long will it take?
+              <svg
+                aria-hidden="true"
+                width="20"
+                height="20"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.85"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="M12 4v16m-8-8h16" />
+              </svg>
+            </summary>
+            <p>
+              A menu or brochure site takes less time than an app with accounts and payments. Share your
+              target date, the features you need and any content you already have so we can propose a
+              timeline.
+            </p>
+          </details>
+          <details>
+            <summary>
+              Can you work with my current website or domain?
+              <svg
+                aria-hidden="true"
+                width="20"
+                height="20"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.85"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="M12 4v16m-8-8h16" />
+              </svg>
+            </summary>
+            <p>
+              Yes. Send your public website link and tell us what you’d like to improve. We can review the
+              existing setup and plan a redesign or targeted updates.
+            </p>
+          </details>
+        </div>
+      </section>
+      <section id="contact-form-section">
+        <div class="wrap block split">
+          <div>
+            <div class="label">Request a quote</div>
+            <h2>Tell us about<br /><em>your project.</em></h2>
+            <p>A few sentences are enough. We’ll reply by email to discuss the scope, cost and timing.</p>
+            <a class="text" href="mailto:sk@novaops.in"
+              >sk@novaops.in
+              <svg
+                aria-hidden="true"
+                width="20"
+                height="20"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.85"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="M5 19 19 5M6 5h13v13" /></svg
+            ></a>
+          </div>
+          <form id="a4ContactForm" action="https://api.web3forms.com/submit" method="post">
+            <input type="hidden" name="access_key" value="914edbca-5f5e-4ed4-8574-67fca47922b2" /><input
+              type="hidden"
+              name="subject"
+              value="New Project Inquiry | NovaOps"
+            />
+            <input type="hidden" name="from_name" value="NovaOps Website" />
+            <input hidden type="checkbox" name="botcheck" tabindex="-1" autocomplete="off" />
+            <div class="fields">
+              <label
+                >Your name<input
+                  id="userName"
+                  name="name"
+                  autocomplete="name"
+                  placeholder="Full name"
+                  required
+                  maxlength="100"
+                  pattern=".*\S.*"
+              /></label>
+              <label
+                >Email address<input
+                  type="email"
+                  id="userEmail"
+                  name="email"
+                  autocomplete="email"
+                  placeholder="you@example.com"
+                  maxlength="120"
+                  required
+              /></label>
             </div>
+            <label
+              >What do you need?<select name="project">
+                <option>Help me choose</option>
+                <option data-key="service-0">Business website</option>
+                <option data-key="service-1">Web application</option>
+                <option data-key="service-2">Mobile app</option>
+                <option data-key="service-3">Existing site or app</option>
+                <option data-key="restaurant">Restaurant website like Forno Rosso</option>
+                <option data-key="gym">Gym website like REP/LAB</option>
+                <option data-key="coaching">Coaching institute website like Orbit Academy</option>
+              </select></label
+            >
+            <label
+              >Project details<textarea
+                id="userMessage"
+                name="message"
+                placeholder="What does your business do? What should customers be able to do online?"
+                rows="4"
+                maxlength="3000"
+                required
+              ></textarea>
+            </label>
+            <button type="submit" class="button">
+              Request a quote
+              <svg
+                aria-hidden="true"
+                width="20"
+                height="20"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.85"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="M4 12h16m-7-7 7 7-7 7" />
+              </svg>
+            </button>
+            <p class="status" role="status" aria-live="polite"></p>
+          </form>
         </div>
-        <div class="copyright animate-on-scroll" style="transition-delay: 0.2s;">
-            &copy; 2026 NovaOps Technologies. All rights reserved. | <a href="admin.html" class="admin-link">Admin
-                Access</a>
-        </div>
+      </section>
+    </main>
+    <footer class="wrap row">
+      <a href="#home" class="logo"><img loading="lazy" src="./assets/logo.png" alt="NovaOps" /></a
+      ><span>© 2026 NovaOps Technologies</span><a class="text" href="#home">Back to top ↑</a>
     </footer>
-
-    <script src="script.js?v=3.1"></script>
-</body>
-
+  </body>
 </html>
